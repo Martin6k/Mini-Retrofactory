@@ -1,0 +1,62 @@
+<link rel="stylesheet" href="styles.css">
+<div id="div-titulo"><h1 id="title"> <text id="text"> RETROFACTORY</text></h1></div>
+<p id="description">Tienda de videojuegos retro</p>
+<br>
+<form ID="survey-form">
+<div class="form_group">
+<label id="name-label" for="name">Nombre: </label>
+<input name="name" id="name" class="form-control" placeholder="Escribe tu nombre" required></div>
+<div class="form_group"><label id="email-label" for="email">Email: </label><input name="email" id="email" type="email" class="form-control" placeholder="Escribe tu email" required></div>
+<div class="form_group"><label id="number-label" for="number">Numero: </label><input name="number" id="number" type="number" class="form-control" placeholder="N° de telefono" min="900000000" max="999999999" required>
+</div>
+
+<br>
+<div class="form_group" >
+<select id="dropdown">
+<option disable selected value>Elige tu medio de pago</option> 
+<option value="debito">debito </option> 
+<option value="credito">credito </option> 
+<option value="efectivo">efectivo </option> 
+</div>
+</select>
+<br>
+
+<div class="form_group">
+  <p>Elige tu forma de retiro: </p>
+  <p>Retiro, despacho , d-rapido:</p>
+  <p>SI:</p>
+  <label>
+  <input name="despacho" value="despacho" class="input-radio" type="radio" checked> 
+  </label>
+   <label>
+  <input name="retiro" value="retiro"  class="input-radio" type="radio" > 
+  </label>
+  <label>
+  <input name="despacho-rapido" value="despacho-rapido"  class="input-radio" type="radio" > 
+  </label></div>
+  <div class="form_group">
+  <p>NO: </p>
+   
+  <label>
+  <input name="despacho" value="despacho" class="input-radio" type="radio" checked> 
+  </label>
+   <label>
+  <input name="retiro" value="retiro"  class="input-radio" type="radio" > 
+  </label>
+  <label>
+  <input name="despacho-rapido" value="despacho-rapido"  class="input-radio" type="radio" > 
+  </label></div>
+
+<div class="form_group"> accesorios<input name="accesorios" value="accesorios"  class="checkbox" type="checkbox" > 
+controles <input name="controles" value="controles"  class="checkbox" type="checkbox" > </div>
+
+<div class="form_group"> 
+  <textarea name="area" value="area"  class="input-textarea"  ></textarea>
+</div>
+
+
+<button type="submit" id="submit" class="submit-button">
+            Enviar
+          </button>
+
+</form>
