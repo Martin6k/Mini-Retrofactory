@@ -1,0 +1,25 @@
+#div-titulo {
+  border:solid black;
+  background-color:blue;
+  
+  
+}
+
+#title{
+
+  text-align:center;
+  
+}
+
+#text{
+  font-size:50px;
+  color:white;
+  text-shadow: -2.1px -2px 0 black,1px  -1px 0 black,1px  -1px 0 black, -1px  2px 0 black;
+}
+
+#description {
+  font-weight:bold;
+  text-align:center;
+  font-size: large;
+  
+}
